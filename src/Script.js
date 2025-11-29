@@ -1,7 +1,7 @@
 const Products = [
   {
     id: 1,
-    name: "Organge Juice",
+    name: "Orange Juice",
     price: 60,
     image: "https://img.freepik.com/free-photo/glass-orange-juice-placed-wood_1150-9661.jpg?semt=ais_hybrid&w=740&q=80",
     description: "Freshly squeezed orange juice, packed with vitamin C and natural sweetness",
