@@ -6,10 +6,6 @@ export default function App({ items }) {
           src={items.image} 
           alt={items.name} 
           className="product-image" 
-          onError={(e) => {
-            e.target.onerror = null;
-            e.target.src = 'https://via.placeholder.com/200x200?text=Image+Not+Found';
-          }}
         />
       </div>
       <div className="product-details">
